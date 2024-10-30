@@ -1,3 +1,5 @@
 /venv/
 /.idea/
 /models/
+config.bat
+node_modules
